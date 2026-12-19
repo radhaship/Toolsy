@@ -1,0 +1,6 @@
+{
+  "name": "Toolsy",
+  "description": "All-in-one client-side utility workspace for PDF signing, image compression, form resizing, URL shortening, link validation, WhatsApp direct messaging, temporary notes, and password generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
